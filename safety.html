@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Banking - Safety and Facts</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="topbar">
+        <span class="brand">Online Banking</span>
+        <div>
+            <a href="index.html" >Home</a>
+            <a href="apps.html" >Indian Apps</a>
+            <a href="safety.html" class="current">Safety &amp; Facts</a>
+        </div>
+    </div>
+
+    <div class="section purple">
+        <div class="two">
+            <div class="text">
+                <h1>Bank online, stay safe</h1>
+                <p class="subtitle">Online banking is useful, but fraudsters try to trick people. A few simple habits protect your money almost every time.</p>
+            </div>
+            <div class="pic">
+                <img class="photo small" src="images/security.jpg" alt="Padlock for security" onerror="useBackup(this, 'images/security.svg')">
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Golden safety rules</h2>
+        <div class="cards">
+            <div class="card stripe-green"><h3>Keep secrets secret</h3><p>Never tell anyone your OTP, UPI PIN, CVV or password. Bank staff will never ask for them.</p></div>
+            <div class="card stripe-green"><h3>Use official apps</h3><p>Download apps only from the Play Store or App Store. Do not click links in unknown messages.</p></div>
+            <div class="card stripe-green"><h3>PIN is for paying</h3><p>You enter the UPI PIN only to send money. If someone asks for it to "send you money", it is a fraud.</p></div>
+            <div class="card stripe-green"><h3>Lock your phone</h3><p>Use a screen lock and app lock, and turn on SMS alerts for every transaction.</p></div>
+        </div>
+    </div>
+
+    <div class="section blue">
+        <div class="two">
+            <div class="pic">
+                <img class="photo small" src="images/family.jpg" alt="Family using a phone" onerror="useBackup(this, 'images/family.svg')">
+            </div>
+            <div class="text">
+                <h2>For students and parents</h2>
+                <p>Teenagers can start with parent-approved apps such as FamPay. Parents should set a spending limit, check the transactions together and explain why the PIN must be kept private. Early practice helps children learn how to save and spend wisely.</p>
+                <h3>If you are cheated</h3>
+                <p>Call your bank at once to block the card or account. Then call the cybercrime helpline <b>1930</b> or report on <b>cybercrime.gov.in</b>. Reporting quickly gives the best chance of stopping the money.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section orange">
+        <h2>Quick quiz</h2>
+        <p>A caller says he is from your bank and asks for your OTP to "stop a fraud". Should you share it?</p>
+        <button onclick="checkAnswer('yes')">Yes, share it</button>
+        <button onclick="checkAnswer('no')">No, never</button>
+        <p id="quizresult"><b></b></p>
+    </div>
+
+    <div class="section">
+        <h2>Words you should know</h2>
+        <table>
+            <tr><th>Term</th><th>Meaning</th></tr>
+            <tr><td>UPI</td><td>Unified Payments Interface, instant payments between bank accounts using a mobile app.</td></tr>
+            <tr><td>OTP</td><td>One-Time Password sent to your phone to confirm a login or payment.</td></tr>
+            <tr><td>QR code</td><td>A square code you scan with your phone camera to pay a shop.</td></tr>
+            <tr><td>Net banking</td><td>Using your bank's website to manage your account.</td></tr>
+            <tr><td>NPCI</td><td>National Payments Corporation of India, which runs UPI, RuPay and BHIM.</td></tr>
+            <tr><td>Digital wallet</td><td>An app that stores money for quick payments, such as the Paytm wallet.</td></tr>
+        </table>
+    </div>
+
+    <div class="section green">
+        <h2>Conclusion</h2>
+        <p>Online banking has made money services faster, cheaper and available to almost everyone in India. With UPI apps such as PhonePe, Google Pay, Paytm, BHIM and FamPay, a phone has become a wallet. The key is to use these tools carefully and never share secret codes.</p>
+    </div>
+
+    <div class="footer">
+        <p><b>Online Banking Information Website</b> | College Mini Project</p>
+        <p class="small">Project contributors (CSC, C3 batch): Prathamesh Sanjay Shende, Shashwati Arvind Mankar, Rudransh Rajendra Joshi, Akanksha Sahadev Waghmare, Bhagyashri Vishnu Rathod</p>
+        <p class="small">Logos belong to their respective companies and are shown for educational purposes. Data: NPCI and Ministry of Finance, 2026.</p>
+    </div>
+</body>
+</html>

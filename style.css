@@ -1,0 +1,143 @@
+/* style.css - common design for all 3 pages */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    color: #1d2433;
+    background-color: #ffffff;
+}
+
+/* ---------- top menu ---------- */
+.topbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dde3ee;
+    padding: 12px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1a56db;
+}
+
+.topbar a {
+    text-decoration: none;
+    color: #1d2433;
+    margin-left: 22px;
+}
+
+.topbar a:hover { color: #1a56db; }
+.topbar a.current { color: #1a56db; font-weight: bold; border-bottom: 2px solid #1a56db; }
+
+/* ---------- sections ---------- */
+.section { padding: 50px 6%; }
+.blue   { background-color: #eaf1ff; }
+.orange { background-color: #fff3e3; }
+.green  { background-color: #e8f8ee; }
+.purple { background-color: #f1ecff; }
+.dark   { background-color: #14213d; color: #ffffff; }
+
+h1 { font-size: 42px; line-height: 1.15; margin: 0 0 14px 0; }
+h2 { font-size: 28px; margin: 0 0 12px 0; color: #14213d; }
+h3 { font-size: 19px; margin: 0 0 6px 0; }
+.dark h2 { color: #ffffff; }
+.subtitle { color: #5a6477; max-width: 700px; }
+
+/* two columns: text + photo */
+.two { display: flex; gap: 36px; align-items: center; flex-wrap: wrap; }
+.two .text { flex: 1; min-width: 280px; }
+.two .pic { flex: 1; min-width: 280px; }
+
+/* ---------- photos ---------- */
+.photo {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 14px;
+    background-color: #c9d8f5;
+    display: block;
+}
+.photo.small { height: 200px; }
+
+/* ---------- cards ---------- */
+.cards { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
+.card {
+    flex: 1;
+    min-width: 230px;
+    background-color: #ffffff;
+    border: 1px solid #dde3ee;
+    border-radius: 12px;
+    padding: 20px;
+}
+.card p { margin: 6px 0; color: #4a5568; }
+.card ul { margin: 6px 0; padding-left: 18px; color: #4a5568; }
+.stripe-blue   { border-top: 5px solid #1a56db; }
+.stripe-orange { border-top: 5px solid #f08c00; }
+.stripe-green  { border-top: 5px solid #1f9d55; }
+.stripe-purple { border-top: 5px solid #5f259f; }
+
+/* ---------- numbers ---------- */
+.numbers { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
+.number { flex: 1; min-width: 200px; text-align: center; padding: 18px; border-radius: 12px; background-color: #1f3158; }
+.number b { display: block; font-size: 34px; color: #ffd166; }
+
+/* ---------- app logos ---------- */
+.logo-box { height: 60px; display: flex; align-items: center; margin-bottom: 10px; }
+.logo-box img { max-height: 48px; max-width: 160px; }
+.fallback {
+    display: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.meta { font-size: 14px; color: #6b7587; margin: 0 0 8px 0; }
+
+/* ---------- tables ---------- */
+table { border-collapse: collapse; width: 100%; background-color: #ffffff; margin-top: 12px; }
+th, td { border: 1px solid #c8d0de; padding: 10px; text-align: left; }
+th { background-color: #1a56db; color: #ffffff; }
+
+/* ---------- buttons ---------- */
+button {
+    background-color: #1a56db;
+    color: #ffffff;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 4px 4px 4px 0;
+}
+button:hover { background-color: #0b3aa8; }
+.more { display: none; margin-top: 8px; padding: 10px; background-color: #f4f7fd; border-radius: 8px; }
+
+.big-btn {
+    display: inline-block;
+    background-color: #1a56db;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* ---------- footer ---------- */
+.footer { background-color: #f4f6fa; padding: 20px 6%; text-align: center; border-top: 1px solid #dde3ee; }
+.footer p { margin: 4px 0; }
+.small { font-size: 12px; color: #7a8497; }
+
+@media (max-width: 700px) {
+    h1 { font-size: 32px; }
+    .topbar { flex-direction: column; }
+    .topbar a { margin: 6px 10px 0 0; }
+}

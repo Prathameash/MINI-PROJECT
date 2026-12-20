@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Banking - Indian Apps</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="topbar">
+        <span class="brand">Online Banking</span>
+        <div>
+            <a href="index.html" >Home</a>
+            <a href="apps.html" class="current">Indian Apps</a>
+            <a href="safety.html" >Safety &amp; Facts</a>
+        </div>
+    </div>
+
+    <div class="section green">
+        <div class="two">
+            <div class="text">
+                <h1>The apps India pays with</h1>
+                <p class="subtitle"><b>UPI (Unified Payments Interface)</b> was launched by NPCI, the National Payments Corporation of India, in April 2016. It connects your bank account to a mobile app. You can send or receive money instantly using a phone number, a UPI ID or a QR code, and you approve every payment with a secret UPI PIN.</p>
+            </div>
+            <div class="pic">
+                <img class="photo small" src="images/qr.jpg" alt="Mobile payment with QR code" onerror="useBackup(this, 'images/qr.svg')">
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Popular payment apps</h2>
+        <p class="subtitle">Click "Read more" on each app to see extra details.</p>
+
+        <div class="cards">
+
+            <div class="card stripe-purple">
+                <div class="logo-box">
+                    <img src="images/phonepe.png" alt="PhonePe logo" onerror="useBackup(this, ['https://cdn.simpleicons.org/phonepe/5f259f', 'images/phonepe.svg'])">
+                </div>
+                <h3>PhonePe</h3>
+                <p class="meta">Started 2015, Bengaluru | Majority owned by Walmart</p>
+                <p>India's biggest UPI app. Send money, scan QR codes, pay bills, recharge, buy insurance and invest in mutual funds.</p>
+                <button onclick="toggleMore('m1', this)">Read more</button>
+                <div class="more" id="m1">
+                    The app was founded by Sameer Nigam, Rahul Chari and Burzin Engineer. Flipkart bought it in 2016 and Walmart took over Flipkart in 2018. In November 2026 it handled about 11.1 billion UPI transactions, around 45 percent of all UPI payments.
+                </div>
+            </div>
+
+            <div class="card stripe-blue">
+                <div class="logo-box">
+                    <img src="images/googlepay.png" alt="Google Pay logo" onerror="useBackup(this, ['https://cdn.simpleicons.org/googlepay/4285F4', 'images/googlepay.svg'])">
+                </div>
+                <h3>Google Pay</h3>
+                <p class="meta">Launched 2017 as Tez | Owned by Google</p>
+                <p>Known for its clean design. Scan and pay, send money to contacts, split bills and get rewards.</p>
+                <button onclick="toggleMore('m2', this)">Read more</button>
+                <div class="more" id="m2">
+                    Google launched it in India as Tez in September 2017 and renamed it Google Pay in 2018. In November 2026 it processed about 7.76 billion UPI transactions, around 31 percent share, the second highest in India.
+                </div>
+            </div>
+
+            <div class="card stripe-blue">
+                <div class="logo-box">
+                    <img src="images/paytm.png" alt="Paytm logo" onerror="useBackup(this, ['https://cdn.simpleicons.org/paytm/00BAF2', 'images/paytm.svg'])">
+                </div>
+                <h3>Paytm</h3>
+                <p class="meta">Started 2010, Noida | One97 Communications</p>
+                <p>Began as a mobile recharge website and grew into a wallet, UPI app and payments service. Famous for its shop soundbox.</p>
+                <button onclick="toggleMore('m3', this)">Read more</button>
+                <div class="more" id="m3">
+                    The company was founded by Vijay Shekhar Sharma. Its small speaker, the soundbox, announces "payment received" in millions of shops. In November 2026 it handled about 1.94 billion UPI transactions.
+                </div>
+            </div>
+
+            <div class="card stripe-orange">
+                <div class="logo-box">
+                    <img src="images/bhim.png" alt="UPI logo" onerror="useBackup(this, ['https://cdn.simpleicons.org/upi/097939', 'images/bhim.svg'])">
+                </div>
+                <h3>BHIM</h3>
+                <p class="meta">Launched December 2016 | By NPCI</p>
+                <p>The government-backed UPI app made by NPCI itself. It is named after Dr. B. R. Ambedkar and has a simple, light design.</p>
+                <button onclick="toggleMore('m4', this)">Read more</button>
+                <div class="more" id="m4">
+                    BHIM stands for Bharat Interface for Money. It works in many languages and is positioned as India's own payment app. Its share of UPI is small, about 1 percent in mid-2026, but it is growing.
+                </div>
+            </div>
+
+            <div class="card stripe-green">
+                <div class="logo-box">
+                    <img src="images/fampay.png" alt="FamPay logo" onerror="useBackup(this, 'images/fampay.svg')">
+                </div>
+                <h3>FamPay (for teenagers)</h3>
+                <p class="meta">Started 2019, Bengaluru | Made for teens</p>
+                <p>Most payment apps need you to be an adult. FamPay is made for teenagers and works with a parent's approval, so children can learn to manage money safely.</p>
+                <button onclick="toggleMore('m5', this)">Read more</button>
+                <div class="more" id="m5">
+                    A teen gets a prepaid card and a payment app. A parent recommends and approves the account and can follow how the money is used. The teen can scan QR codes, pay online and track their spending. Check the app for its current age rules.
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section orange">
+        <h2>UPI transactions in November 2026</h2>
+        <table>
+            <tr><th>App</th><th>Transactions</th><th>Share of volume</th></tr>
+            <tr><td>PhonePe</td><td>11.1 billion</td><td>44.93%</td></tr>
+            <tr><td>Google Pay</td><td>7.76 billion</td><td>31.41%</td></tr>
+            <tr><td>Paytm</td><td>1.94 billion</td><td>about 8%</td></tr>
+        </table>
+        <p class="small">Source: NPCI data reported by SiliconIndia (Nov 2026). Together PhonePe and Google Pay handle more than three out of four UPI payments.</p>
+    </div>
+
+    <div class="section purple">
+        <h2>Other ways to move money</h2>
+        <div class="cards">
+            <div class="card stripe-purple"><h3>IMPS</h3><p>Instant transfer through mobile, available at any hour since 2010.</p></div>
+            <div class="card stripe-purple"><h3>NEFT</h3><p>Transfers in batches, now available 24 x 7. Good for normal payments.</p></div>
+            <div class="card stripe-purple"><h3>RTGS</h3><p>Real-time transfer for large payments, minimum Rs 2 lakh.</p></div>
+            <div class="card stripe-purple"><h3>RuPay</h3><p>An Indian card network by NPCI, used for debit and credit cards.</p></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p><b>Online Banking Information Website</b> | College Mini Project</p>
+        <p class="small">Project contributors (CSC, C3 batch): Prathamesh Sanjay Shende, Shashwati Arvind Mankar, Rudransh Rajendra Joshi, Akanksha Sahadev Waghmare, Bhagyashri Vishnu Rathod</p>
+        <p class="small">Logos belong to their respective companies and are shown for educational purposes. Data: NPCI and Ministry of Finance, 2026.</p>
+    </div>
+</body>
+</html>
